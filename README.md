@@ -68,8 +68,8 @@ Normalized Marks (0-1) : [0.88 0.92 0.85 0.95 0.8  0.9 ]
 ## 🚀 How to Run the Project
 
 1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/<your-username>/Student-Report-Management.git
+   ```//github.com/Monica2509
+ https:`//github.com/Monica2509//Student-Report-Management.git
 
 cd Student-Report-Management
 pip install numpy
