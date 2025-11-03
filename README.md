@@ -68,7 +68,7 @@ Normalized Marks (0-1) : [0.88 0.92 0.85 0.95 0.8  0.9 ]
 ## 🚀 How to Run the Project
 
 1. **Clone the Repository**
-   ```//github.com/Monica2509
+
  https:`//github.com/Monica2509//Student-Report-Management.git
 
 cd Student-Report-Management
